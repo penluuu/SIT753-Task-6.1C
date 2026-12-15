@@ -45,4 +45,4 @@ pipeline {
         stage('Deploy to Production') {
             steps {
                 echo "Deploy the application to ${env.PRODUCTION_ENVIRONMENT}"
-                echo 'Tools: Ansible and AWS EC2'}}}
+                echo 'Tools: Ansible and AWS EC2'}}}}
